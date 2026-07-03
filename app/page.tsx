@@ -11,7 +11,7 @@ export default function Home() {
   const [selectedCitation, setSelectedCitation] = useState<string | null>(null);
 
   return (
-    <main className="mx-auto max-w-[640px] px-6 py-12 md:py-20">
+    <main className="mx-auto max-w-[640px] px-7 py-12 md:py-20">
       {/* Magazine hero */}
       <header className="mb-12 border-b border-neutral-200 pb-10">
         <span className="font-mono text-xs uppercase tracking-widest text-neutral-400">
